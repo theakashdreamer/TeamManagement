@@ -94,7 +94,7 @@
         </receiver>
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyAa904SpGHU82jbCBu-pDkzFy4AtwvxTc8" />
+            android:value="AIzaSyAa904SpGHU82jbCjhghfhgfBu-pDkzFy4AtwvxTc8" />
     </application>
 
 </manifest>
