@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Optional Camera if you scan QR or take pictures -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+    <uses-permission android:name="android.permission.CAMERA" />
+
+    <!-- Internet (Firebase, Maps, API calls) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Notifications for Android 13+ -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- Maps Location -->
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <!-- Exact alarms for reminder -->
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+
+    <!-- Restore alarms after reboot -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+
+    <!-- Media access -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+
+    <application
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/edu_lite_icon"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/edu_lite_icon"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.EduLite"
+        >
+        <activity
+            android:name=".eventManager.EventManageMentActivity"
+            android:exported="false"
+           />
+        <activity
+            android:name=".teamModule.TeamMyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".enrollments.Enrollments_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".kidsWork.CelebrationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".kidswords.CategoriesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".kidsWork.KidsWordsActivity"
+            android:exported="false">
+
+            <!--
+                <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            -->
+        </activity>
+        <activity
+            android:name=".dashBoard.DashboardActivity"
+            android:exported="false"
+            android:theme="@style/Theme.EduLite.NoActionBar" />
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/EduLite.Splash"
+            >
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <receiver
+            android:name=".reciever.AlarmReceiver"
+            android:enabled="true"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="com.skysoftsolution.basictoadavance" />
+            </intent-filter>
+        </receiver>
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyAa904SpGHU82jbCBu-pDkzFy4AtwvxTc8" />
+    </application>
+
+</manifest>

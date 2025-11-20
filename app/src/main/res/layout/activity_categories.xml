@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".kidswords.CategoriesActivity">
+
+    <TextView
+        android:id="@+id/txtSelectCategory"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select Category"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#444444"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <androidx.gridlayout.widget.GridLayout
+        android:id="@+id/gridCategories"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:padding="16dp"
+        app:columnCount="2"
+        app:layout_constraintTop_toBottomOf="@id/txtSelectCategory"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:rowCount="3">
+
+        <!-- Animals -->
+        <include
+            android:id="@+id/cardAnimals"
+            layout="@layout/item_category_card"
+            android:layout_width="0dp"
+            android:layout_margin="@dimen/dp_5"
+            android:layout_height="wrap_content"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1" />
+
+        <!-- Fruits -->
+        <include
+            android:id="@+id/cardFruits"
+            layout="@layout/item_category_card"
+            android:layout_width="0dp"
+            android:layout_margin="@dimen/dp_5"
+            android:layout_height="wrap_content"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1" />
+
+        <!-- Colors -->
+        <include
+            android:id="@+id/cardColors"
+            layout="@layout/item_category_card"
+            android:layout_width="0dp"
+            android:layout_margin="@dimen/dp_5"
+            android:layout_height="wrap_content"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1" />
+
+        <!-- Toys -->
+        <include
+            android:id="@+id/cardToys"
+            layout="@layout/item_category_card"
+            android:layout_width="0dp"
+            android:layout_margin="@dimen/dp_5"
+            android:layout_height="wrap_content"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1" />
+
+        <!-- Body Parts -->
+        <include
+            android:id="@+id/cardBodyParts"
+            layout="@layout/item_category_card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1" />
+
+    </androidx.gridlayout.widget.GridLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

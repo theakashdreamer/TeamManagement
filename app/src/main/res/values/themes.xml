@@ -1,0 +1,100 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 🌟 EduLite Brand Colors -->
+    <!-- Primary: Navy Blue | Secondary: Gold Accent -->
+
+    <!-- MAIN App Theme -->
+    <style name="Theme.EduLite" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Brand Colors -->
+        <item name="colorPrimary">#FFB300</item> <!-- Warm golden yellow -->
+        <item name="colorPrimaryVariant">#FF8F00</item> <!-- Deep sunrise orange -->
+        <item name="colorOnPrimary">#000000</item> <!-- Black text for strong contrast -->
+
+        <!-- Secondary: Calm Sky Blue -->
+        <item name="colorSecondary">#29B6F6</item> <!-- Bright morning sky blue -->
+        <item name="colorSecondaryVariant">#0288D1</item> <!-- Deep sky blue -->
+        <item name="colorOnSecondary">#FFFFFF</item> <!-- White text for contrast -->
+
+        <!-- Background: Light Cloud Mist -->
+        <item name="android:colorBackground">#FFF3E0</item> <!-- Light peach background -->
+        <item name="colorSurface">#FFFFFF</item> <!-- Cards and surfaces bright white -->
+        <item name="colorOnSurface">#333333</item> <!-- Dark text for readability -->
+
+        <!-- Status Bar: Soft Sunrise Tint -->
+        <item name="android:statusBarColor">#FF8F00</item>
+
+        <!-- Navigation Bar: Golden Hue -->
+        <item name="android:navigationBarColor">#FFB300</item>
+
+        <!-- Text Colors -->
+        <item name="android:textColorPrimary">#222222</item>
+        <item name="android:textColorSecondary">#555555</item>
+
+    </style>
+
+    <!-- 🌙 Dark Mode -->
+    <style name="Theme.EduLite.Dark" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#1565C0</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#FFC107</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <item name="android:colorBackground">#121212</item>
+        <item name="colorSurface">#1E1E1E</item>
+        <item name="colorOnSurface">#E0E0E0</item>
+
+        <item name="android:statusBarColor">#003C8F</item>
+        <item name="android:navigationBarColor">#000000</item>
+    </style>
+
+    <!-- Toolbar Style -->
+    <style name="EduLite.Toolbar" parent="@style/Widget.MaterialComponents.Toolbar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">?attr/actionBarSize</item>
+        <item name="android:background">?attr/colorPrimary</item>
+        <item name="android:elevation">4dp</item>
+        <item name="titleTextColor">#FFFFFF</item>
+        <item name="subtitleTextColor">#E0E0E0</item>
+    </style>
+
+    <!-- Splash Theme -->
+    <style name="EduLite.Splash" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+      <!--  <item name="android:windowBackground">@drawable/splash_background</item>-->
+        <item name="android:windowNoTitle">true</item>
+
+        <!-- Make sure status bar icons look correct -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+
+
+    <style name="Theme.EduLite.NoActionBar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Disable ActionBar -->
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+
+        <!-- Primary: Sunrise Gold -->
+        <item name="colorPrimary">#FFA726</item> <!-- Vibrant orange -->
+        <item name="colorPrimaryVariant">#FB8C00</item> <!-- Deep sunset orange -->
+        <item name="colorOnPrimary">#000000</item> <!-- Strong contrast for text -->
+
+        <!-- Secondary: Morning Sky Blue -->
+        <item name="colorSecondary">#29B6F6</item> <!-- Clear morning blue -->
+        <item name="colorSecondaryVariant">#0288D1</item> <!-- Deep sky -->
+        <item name="colorOnSecondary">#FFFFFF</item> <!-- White text on blue -->
+
+        <!-- Background and Surface: Light and uplifting -->
+        <item name="android:colorBackground">#FFF8E1</item> <!-- Soft morning light -->
+        <item name="colorSurface">#FFFFFF</item> <!-- Clean white for cards -->
+        <item name="colorOnSurface">#333333</item> <!-- Deep grey for readable text -->
+
+        <!-- Status Bar: Deep Orange for sunrise feeling -->
+        <item name="android:statusBarColor">#FB8C00</item>
+
+        <!-- Navigation Bar: Light Sky Tone -->
+        <item name="android:navigationBarColor">#FFE0B2</item> <!-- Light peach -->
+
+    </style>
+
+
+</resources>
